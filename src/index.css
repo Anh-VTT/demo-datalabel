@@ -1,0 +1,29 @@
+@import url('../styles.css');
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: var(--font-mono);
+}
+
+/* Additional app-specific styles */
+#root {
+  min-height: 100vh;
+}
+
+/* Smooth transitions for theme switching */
+* {
+  transition: background-color var(--transition-base),
+    color var(--transition-base),
+    border-color var(--transition-base);
+}
+
+/* Prevent transition on page load */
+.preload * {
+  transition: none !important;
+}
